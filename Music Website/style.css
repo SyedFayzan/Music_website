@@ -1,0 +1,323 @@
+:root {
+  --purple: rgb(33, 2, 84);
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* LAYOUT */
+.con {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+header {
+  background-color: var(--purple);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li {
+  border-bottom: 2px solid transparent;
+  transition: border 0.2s ease-out;
+}
+
+nav ul li:hover {
+  border-bottom: 2px solid white;
+}
+
+/* HERO */
+.hero {
+  background-image: url("images/hero_image.png");
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero,
+.vid {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero .cont {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.hero h1 {
+  font-size: 96px;
+}
+
+.hero h3 {
+  font-size: 32px;
+}
+
+/* MUSIC */
+.music {
+  padding-top: 50px;
+  background: rgb(39, 8, 78);
+  color: white;
+  text-align: center;
+}
+
+.music .co {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.music .img {
+  margin-top: -400px;
+  position: relative;
+  top: 400px;
+}
+
+.music button {
+  padding: 10px 15px;
+  border: none;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.music button:hover {
+  opacity: 0.8;
+}
+
+/* ABOUT */
+.about {
+  padding-top: 500px;
+  display: grid;
+  place-items: center;
+  gap: 50px;
+  text-align: center;
+}
+
+.sec {
+  padding: 10px 15px;
+  border: none;
+  background-color: var(--purple);
+  color: white;
+  cursor: pointer;
+}
+
+/* VIDEO */
+.vid {
+  background-image: url("images/video.png");
+  min-height: 800px;
+  display: grid;
+  place-items: center;
+  color: white;
+  text-align: center;
+}
+
+.vid .container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: -200px;
+}
+
+/* GIFT */
+.gift {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 100px 0;
+}
+
+.gifcon {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* FOOTER */
+.footup {
+  background-color: var(--purple);
+  padding: 20px;
+}
+
+.connn {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  gap: 40px;
+}
+
+.footup h4 {
+  border-bottom: 2px solid white;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.footlow {
+  background-color: rgb(54, 6, 132);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  color: white;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 64px;
+  }
+
+  .hero h3 {
+    font-size: 26px;
+  }
+
+  .about {
+    padding-top: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .hero h3 {
+    font-size: 20px;
+  }
+
+  .hero p {
+    padding: 0 20px;
+  }
+
+  .music .img {
+    margin-top: 0;
+    top: 0;
+  }
+
+  .about {
+    padding-top: 100px;
+  }
+
+  .vid .container {
+    margin-top: 0;
+    padding: 20px;
+  }
+
+  .gift {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .connn {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* MENU ICON */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* MOBILE NAV */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    color: white;
+  }
+
+  .nav-links {
+    position:absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* text-align: center; */
+    background-color: var(--purple);
+    padding: 15px 12px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transform: translateX(-100%);
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.4s ease-in-out;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+  transform: translateY(0);
+  transform: translateX(0%);
+  pointer-events: auto;
+  }
+
+  nav {
+    align-items: flex-start;
+    position: relative;
+  }
+}
+
